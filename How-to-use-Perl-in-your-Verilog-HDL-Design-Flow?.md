@@ -29,7 +29,7 @@ li.content {font-size: 10pt;
 
 .indexTitle{
 	padding-left: 24px;
-	background-image: url(http://jwebb-design.com/templates/sitemaster/arrow.gif);
+	background-image: url(http://original.jwebb-design.com/templates/sitemaster/arrow.gif);
 	background-repeat: no-repeat;
 	background-position: 0px 3px;
 	font-family: Arial, Helvetica, sans-serif;
